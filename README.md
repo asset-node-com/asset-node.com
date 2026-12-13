@@ -12,6 +12,19 @@ Track hardware, software licences, and who has what — across the full asset li
 
 ---
 
+## Try an inventory check
+
+Start with one room and a list of the devices you expect to find. Record what you can physically verify,
+then set aside missing devices and duplicate serial numbers for review.
+
+- [Download an Excel inventory template and see the import fields](https://asset-node.com/en/blog/it-inventar-vorlage).
+- [Follow a 50-laptop order through delivery, assignment and return](https://asset-node.com/en/blog/itam).
+- [Connect Microsoft Intune](https://asset-node.com/en/guides/intune) to bring existing device records into the inventory.
+
+When checking a replacement, compare the exact part numbers in the [laptop](https://asset-node.com/en/store/category/laptop)
+or [memory](https://asset-node.com/en/store/category/memory) catalog. Confirm the configuration against the manufacturer's
+documentation before ordering.
+
 ## What it does
 
 AssetNode is an IT asset management (ITAM) platform. It answers the questions that get expensive when nobody
@@ -39,7 +52,7 @@ for tests. Deployed as a single container.
 Requires Node 20+ and a MongoDB instance.
 
 ```bash
-git clone https://github.com/elixio-io/asset-node.com.git
+git clone https://github.com/asset-node-com/asset-node.com.git
 cd asset-node.com
 npm install
 
@@ -90,12 +103,12 @@ Prefer not to run it yourself? The [hosted version](https://app.asset-node.com) 
 ## Contributing
 
 Contributions are welcome — see [CONTRIBUTING.md](CONTRIBUTING.md). Start with issues labelled
-[`good first issue`](https://github.com/elixio-io/asset-node.com/labels/good%20first%20issue).
+[`good first issue`](https://github.com/asset-node-com/asset-node.com/labels/good%20first%20issue).
 
 Working with an AI coding agent? [AGENTS.md](AGENTS.md) has the build commands, architecture map, and the
 repository-specific traps that have each caused a production incident here.
 
-Mirrors: [GitHub](https://github.com/elixio-io/asset-node.com) · [Codeberg](https://codeberg.org/elixio/asset-node.com).
+Mirrors: [GitHub](https://github.com/asset-node-com/asset-node.com) · [Codeberg](https://codeberg.org/elixio/asset-node.com).
 Both are kept in sync; open issues and pull requests on whichever you prefer.
 
 ## Security
